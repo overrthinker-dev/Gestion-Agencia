@@ -1,0 +1,5 @@
+{
+  "app_name": "Sistema Gestion",
+  "db_name": "app.db",
+  "modulos_activos": ["clientes"]
+}

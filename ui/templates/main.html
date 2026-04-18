@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="..\static\styles.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>{Cliente}</title>
+</head>
+
+<body>
+    <div class="login" style="display:none;">
+        <div class="login-logo">
+            Logo
+        </div>
+        <form>
+            <input type="text" placeholder="Usuario" required>
+            <input type="password" placeholder="Contraseña" required>
+            <button type="submit">Entrar</button>
+        </form>
+        <p id="login-info"></p>
+    </div>
+
+    <div id="app" >
+
+        <header>
+            <div class="header-logo-login">
+                <!-- <img src="" alt="logo"> -->
+                <h3>Logo</h3>
+
+                <div class="desplegable">
+                    <button onclick="toggleMenu(event)">
+                        <img src="..\static\images\icons\menu.png" alt="">
+                    </button>
+
+                    <div class="desplegable-content" id="menu">
+                        <button>
+                            <img src="..\static\images\icons\person.png" alt="">
+                            Usuarios
+                        </button>
+
+                        <button>
+                            <img src="..\static\images\icons\settings.png" alt="">
+                            Configuración
+                        </button>
+
+                        <button>
+                            <img src="..\static\images\icons\logout.png" alt="">
+                            Cerrar sesión
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="header-nav">
+                <nav>
+                    <ul>
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#">Flota</a></li>
+                        <li><a href="#">Ventas</a></li>
+                        <li><a href="#">Clientes</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div>Contenido principal</div>
+        </main>
+
+        <footer>
+            <p>&reg; Leonel Raffaelli 2026</p>
+            <p>v1.0</p>
+        </footer>
+
+        <script>
+            function toggleMenu(e) {
+                e.stopPropagation(); // evita que se cierre al clickear
+
+                const menu = document.getElementById("menu");
+                menu.classList.toggle("show");
+            }
+
+            // cerrar si clickeas afuera
+            window.addEventListener("click", function () {
+                const menu = document.getElementById("menu");
+                menu.classList.remove("show");
+            });
+        </script>
+    </div>
+
+</body>
+
+</html>
+<!-- ICONOS: SIZE 600 COLOR #e4e6eb W700 G200 OS48 ROUNDED -->
