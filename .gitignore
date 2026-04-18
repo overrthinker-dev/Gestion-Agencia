@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos
+venv/
+.env
+
+# Base de datos
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
